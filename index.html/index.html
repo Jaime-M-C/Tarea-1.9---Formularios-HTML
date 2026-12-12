@@ -7,162 +7,163 @@
 </head>
 <body>
 
-  <!-- form: contenedor de un formulario; action: URL a donde se envían los datos del formulario; method: forma de enviar los datos del formulario hacia la URL (en este caso con get) -->
-  <form action="index.html" method="get">
+    <!-- form: contenedor de un formulario; action: URL a donde se envían los datos del formulario; method: forma de enviar los datos del formulario hacia la URL (en este caso con get) -->
+    <form action="index.html" method="get">
 
-    <!-- fieldset: agrupa campos dentro de un formulario -->
-    <fieldset>
+        <!-- fieldset: agrupa campos dentro de un formulario -->
+        <fieldset>
 
-        <!-- legend: pone un título o etiqueta descriptiva a un campo creado con fieldset -->
-        <legend>Datos personales by Jaime</legend>
+            <!-- legend: pone un título o etiqueta descriptiva a un campo creado con fieldset -->
+            <legend>Datos personales by Jaime</legend>
 
-        <!-- label: una etiqueta descriptiva asociada a un campo; for: enlaza el label con el id del campo -->
-        <label for="nombre">Nombre:</label>
+            <!-- label: una etiqueta descriptiva asociada a un campo; for: enlaza el label con el id del campo -->
+            <label for="nombre">Nombre:</label>
 
-        <!-- input: crea campos interactivos para introducir datos; type="text": caja texto de una sola línea; id: identificador único; name: identifica cada dato cuando se envía al formulario; placeholder: mueestra un texto de ayuda o ejemplo dentro de un campo; required: obliga a rellenar un campo; autofocus: enfoca un elemnto del formulario al cargar la página; size: ancho visible aproximado en caracteres; maxlength: número máximo de caracteres permitidos que se pueden escribir-->
-        <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required autofocus size="30" maxlength="40">
+            <!-- input: crea campos interactivos para introducir datos; type="text": caja texto de una sola línea; id: identificador único; name: identifica cada dato cuando se envía al formulario; placeholder: mueestra un texto de ayuda o ejemplo dentro de un campo; required: obliga a rellenar un campo; autofocus: enfoca un elemnto del formulario al cargar la página; size: ancho visible aproximado en caracteres; maxlength: número máximo de caracteres permitidos que se pueden escribir-->
+            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required autofocus size="30" maxlength="40">
 
-        <!-- br: introduce un salto de línea -->
-        <br><br>
+            <!-- br: introduce un salto de línea -->
+            <br><br>
 
-        <label for="contrasena">Contraseña:</label>
+            <label for="contrasena">Contraseña:</label>
 
-        <!-- type="password": oculta los caracteres escritos con puntos o asteriscos; minlength: número mínimo de caracteres permitidos que se pueden escribir -->
-        <input type="password" id="contrasena" name="contrasena" minlength="8">
-        <br><br>
+            <!-- type="password": oculta los caracteres escritos con puntos o asteriscos; minlength: número mínimo de caracteres permitidos que se pueden escribir -->
+            <input type="password" id="contrasena" name="contrasena" minlength="8">
+            <br><br>
 
-        <label for="correo">Correo electrónico:</label>
+            <label for="correo">Correo electrónico:</label>
 
-        <!-- type="email": revisa que el texto tenga formato de correo electrónico -->
-        <input type="email" id="correo" name="correo" required>
-        <br><br>
+            <!-- type="email": revisa que el texto tenga formato de correo electrónico -->
+            <input type="email" id="correo" name="correo" required>
+            <br><br>
 
-        <label for="telefono">Teléfono:</label>
+            <label for="telefono">Teléfono:</label>
 
-        <!-- type="tel": campo pensado para números de teléfono; pattern: define un formato exacto que el valor del campo debe cumplir -->
-        <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}">
-        <br><br>
+            <!-- type="tel": campo pensado para números de teléfono; pattern: define un formato exacto que el valor del campo debe cumplir -->
+            <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}">
+            <br><br>
         
 
-        <label for="fecha_nacimiento">Fecha de nacimiento:</label>
+            <label for="fecha_nacimiento">Fecha de nacimiento:</label>
 
-        <!-- type="date": muestra un selector que permite introducir una fecha (indicando año, mes y día) -->
-        <input type="date" id="fecha_nacimiento" name="fecha_nacimiento">
-        <br><br>
+            <!-- type="date": muestra un selector que permite introducir una fecha (indicando año, mes y día) -->
+            <input type="date" id="fecha_nacimiento" name="fecha_nacimiento">
+            <br><br>
 
-        <label for="foto">Foto:</label>
+            <label for="foto">Foto:</label>
 
-        <!-- type="file": permite seleccionar uno o varios archivos del dispositivo -->
-        <input type="file" id="foto" name="foto">
-        <br><br>
+            <!-- type="file": permite seleccionar uno o varios archivos del dispositivo -->
+            <input type="file" id="foto" name="foto">
+            <br><br>
 
-        <label for="curso">Curso:</label>
+            <label for="curso">Curso:</label>
 
-        <!-- value: define el valor inicial o enviado del campo, cambia la función según que etiqueta se use; readonly: impide editar el campo pero sí permite seleccionarlo y enviarlo, es decir que solo permite lectura -->
-        <input type="text" id="curso" name="curso" value="2026-27" readonly>
-        <br><br>
+            <!-- value: define el valor inicial o enviado del campo, cambia la función según que etiqueta se use; readonly: impide editar el campo pero sí permite seleccionarlo y enviarlo, es decir que solo permite lectura -->
+            <input type="text" id="curso" name="curso" value="2026-27" readonly>
+            <br><br>
 
-        <label for="centro">Centro:</label>
+            <label for="centro">Centro:</label>
 
-        <!-- disabled: desactiva un elemento del formulario, impidiendo usarlo y enviar su valor al mandar el formulario -->
-        <input type="text" id="centro" name="centro" value="IES La Asunción" disabled>
+            <!-- disabled: desactiva un elemento del formulario, impidiendo usarlo y enviar su valor al mandar el formulario -->
+            <input type="text" id="centro" name="centro" value="IES La Asunción" disabled>
 
-    </fieldset>
-    <br>
-
-
-    <fieldset>
-        <legend>Preferencias</legend>
-
-        <p>Turno:</p>
-
-        <!-- type="radio": crea un botón de opción para que el usuario elija una sola opción; checked: marca la opción por defecto cuando se carga la página -->
-        <input type="radio" id="turno_manana" name="turno" value="manana" checked>
-        <label for="turno_manana">Mañana</label>
-
-        <input type="radio" id="turno_tarde" name="turno" value="tarde">
-        <label for="turno_tarde">Tarde</label>
-        <br><br>
-
-        <p>Intereses:</p>
-
-        <!-- type="checkbox": crea una casilla de verificación para que el usuario pueda marcar o desmarcar opciones de forma independiente -->
-        <input type="checkbox" id="int_lmsgi" name="intereses" value="lmsgi">
-        <label for="int_web">Lenguajes de marcas y sistemas de gestión de información</label>
-
-        <input type="checkbox" id="int_entornos" name="intereses" value="entornos">
-        <label for="int_redes">Entornos de desarrollo</label>
-
-        <input type="checkbox" id="int_datos" name="intereses" value="datos">
-        <label for="int_datos">Bases de datos</label>
-        <br><br>
+        </fieldset>
+        <br>
 
 
-        <label for="horas_estudio">Horas de estudio:</label>
+        <fieldset>
+            <legend>Preferencias</legend>
 
-        <!-- type="number": crea un campo diseñado para escribir números; min: valor mínimo permitido; max: valor máximo permitido; step: intervalo o salto permitido entre valores válidos en campos númericos -->
-        <input type="number" id="horas_estudio" name="horas_estudio" min="0" max="10" step="2">
-        <br><br>
+            <p>Turno:</p>
 
-        <label for="nivel">Nivel:</label>
+            <!-- type="radio": crea un botón de opción para que el usuario elija una sola opción; checked: marca la opción por defecto cuando se carga la página -->
+            <input type="radio" id="turno_manana" name="turno" value="manana" checked>
+            <label for="turno_manana">Mañana</label>
 
-        <!-- type="range": crea un control deslizante para elegir un valor dentro de un rango -->
-        <input type="range" id="nivel" name="nivel" min="1" max="10">
-        <br><br>
+            <input type="radio" id="turno_tarde" name="turno" value="tarde">
+            <label for="turno_tarde">Tarde</label>
+            <br><br>
 
-        <label for="color_favorito">Color favorito:</label>
+            <p>Intereses:</p>
 
-        <!-- type="color": crea un selector de color para que el usuario elija un color -->
-        <input type="color" id="color_favorito" name="color_favorito">
-        <br><br>
+            <!-- type="checkbox": crea una casilla de verificación para que el usuario pueda marcar o desmarcar opciones de forma independiente -->
+            <input type="checkbox" id="int_lmsgi" name="intereses" value="lmsgi">
+            <label for="int_web">Lenguajes de marcas y sistemas de gestión de información</label>
 
-        <label for="hora">Hora:</label>
+            <input type="checkbox" id="int_entornos" name="intereses" value="entornos">
+            <label for="int_redes">Entornos de desarrollo</label>
 
-        <!-- type="time": crea un selector para introducir una hora y los minutos -->
-        <input type="time" id="hora" name="hora">
-        <br><br>
-
-        <label for="semana">Semana:</label>
-
-        <!-- type="week": crea un selector para seleccionar una semana concreta del año -->
-        <input type="week" id="semana" name="semana">
-        <br><br>
-
-        <label for="mes">Mes:</label>
-
-        <!-- type="month": crea un selector para introducir un mes y un año -->
-        <input type="month" id="mes" name="mes">
-        <br><br>
+            <input type="checkbox" id="int_datos" name="intereses" value="datos">
+            <label for="int_datos">Bases de datos</label>
+            <br><br>
 
 
-        <label for="modulos">Módulos:</label>
+            <label for="horas_estudio">Horas de estudio:</label>
 
-        <!-- select: crea un menú desplegable o lista de selección; multiple: permite elegir más de una opción -->
-        <select id="modulos" name="modulos" multiple>
+            <!-- type="number": crea un campo diseñado para escribir números; min: valor mínimo permitido; max: valor máximo permitido; step: intervalo o salto permitido entre valores válidos en campos númericos -->
+            <input type="number" id="horas_estudio" name="horas_estudio" min="0" max="10" step="2">
+            <br><br>
 
-            <!-- optgroup: agrupa opciones relacionadas dentro de un select -->
-            <optgroup label="Primer curso">
+            <label for="nivel">Nivel:</label>
 
-                <!-- option: define cada una de las opciones individuales que aparecen dentro de un select o de un optgroup que está dentro de un select; selected: indica que una etiqueta option viene marcada por defecto cuando se carga la página. -->
-                <option value="lm" selected>Lenguajes de marcas</option>
-                <option value="bd">Bases de datos</option>
+            <!-- type="range": crea un control deslizante para elegir un valor dentro de un rango -->
+            <input type="range" id="nivel" name="nivel" min="1" max="10">
+            <br><br>
 
-            </optgroup>
+            <label for="color_favorito">Color favorito:</label>
 
-            <optgroup label="Segundo curso">
-                <option value="si">Sistemas informáticos</option>
-                <option value="edd">Entornos de desarrollo</option>
-            </optgroup>
+            <!-- type="color": crea un selector de color para que el usuario elija un color -->
+            <input type="color" id="color_favorito" name="color_favorito">
+            <br><br>
 
-        </select>
-        <br><br>
+            <label for="hora">Hora:</label>
 
-        <label for="comentarios">Comentarios:</label>
+            <!-- type="time": crea un selector para introducir una hora y los minutos -->
+            <input type="time" id="hora" name="hora">
+            <br><br>
 
-        <!-- textarea: crea un cuadro de texto multilínea para que el usuario pueda escribir textos largos; rows: indica el número de filas visibles; cols: indica el ancho visible en columnas -->
-        <textarea id="comentarios" name="comentarios" rows="4" cols="35"></textarea>
-    </fieldset>
-    <br>
+            <label for="semana">Semana:</label>
+
+            <!-- type="week": crea un selector para seleccionar una semana concreta del año -->
+            <input type="week" id="semana" name="semana">
+            <br><br>
+
+            <label for="mes">Mes:</label>
+
+            <!-- type="month": crea un selector para introducir un mes y un año -->
+            <input type="month" id="mes" name="mes">
+            <br><br>
+
+
+            <label for="modulos">Módulos:</label>
+
+            <!-- select: crea un menú desplegable o lista de selección; multiple: permite elegir más de una opción -->
+            <select id="modulos" name="modulos" multiple>
+
+                <!-- optgroup: agrupa opciones relacionadas dentro de un select -->
+                <optgroup label="Primer curso">
+
+                    <!-- option: define cada una de las opciones individuales que aparecen dentro de un select o de un optgroup que está dentro de un select; selected: indica que una etiqueta option viene marcada por defecto cuando se carga la página. -->
+                    <option value="lm" selected>Lenguajes de marcas</option>
+                    <option value="bd">Bases de datos</option>
+
+                </optgroup>
+
+                <optgroup label="Segundo curso">
+                    <option value="si">Sistemas informáticos</option>
+                    <option value="edd">Entornos de desarrollo</option>
+                </optgroup>
+
+            </select>
+            <br><br>
+
+            <label for="comentarios">Comentarios:</label>
+
+            <!-- textarea: crea un cuadro de texto multilínea para que el usuario pueda escribir textos largos; rows: indica el número de filas visibles; cols: indica el ancho visible en columnas -->
+            <textarea id="comentarios" name="comentarios" rows="4" cols="35"></textarea>
+        </fieldset>
+        <br>
+
 
 </body>
 </html>
