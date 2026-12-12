@@ -42,6 +42,33 @@
         <!-- type="tel": campo pensado para números de teléfono; pattern: define un formato exacto que el valor del campo debe cumplir -->
         <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}">
         <br><br>
+        
+
+        <label for="fecha_nacimiento">Fecha de nacimiento:</label>
+
+        <!-- type="date": muestra un selector que permite introducir una fecha (indicando año, mes y día) -->
+        <input type="date" id="fecha_nacimiento" name="fecha_nacimiento">
+        <br><br>
+
+        <label for="foto">Foto:</label>
+
+        <!-- type="file": permite seleccionar uno o varios archivos del dispositivo -->
+        <input type="file" id="foto" name="foto">
+        <br><br>
+
+        <label for="curso">Curso:</label>
+
+        <!-- value: define el valor inicial o enviado del campo, cambia la función según que etiqueta se use; readonly: impide editar el campo pero sí permite seleccionarlo y enviarlo, es decir que solo permite lectura -->
+        <input type="text" id="curso" name="curso" value="2026-27" readonly>
+        <br><br>
+
+        <label for="centro">Centro:</label>
+
+        <!-- disabled: desactiva un elemento del formulario, impidiendo usarlo y enviar su valor al mandar el formulario -->
+        <input type="text" id="centro" name="centro" value="IES La Asunción" disabled>
+
+    </fieldset>
+    <br>
     
 </body>
 </html>
