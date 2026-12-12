@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tarea 1.9 - Formularios HTML</title>
 </head>
+
 <body>
 
     <!-- form: contenedor de un formulario; action: URL a donde se envían los datos del formulario; method: forma de enviar los datos del formulario hacia la URL (en este caso con get) -->
@@ -20,7 +22,8 @@
             <label for="nombre">Nombre:</label>
 
             <!-- input: crea campos interactivos para introducir datos; type="text": caja texto de una sola línea; id: identificador único; name: identifica cada dato cuando se envía al formulario; placeholder: muestra un texto de ayuda o ejemplo dentro de un campo; required: obliga a rellenar un campo; autofocus: enfoca un elemnto del formulario al cargar la página; size: ancho visible aproximado en caracteres; maxlength: número máximo de caracteres permitidos que se pueden escribir-->
-            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required autofocus size="30" maxlength="40">
+            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required autofocus size="30"
+                maxlength="40">
 
             <!-- br: introduce un salto de línea -->
             <br><br>
@@ -42,7 +45,7 @@
             <!-- type="tel": campo pensado para números de teléfono; pattern: define un formato exacto que el valor del campo debe cumplir -->
             <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}">
             <br><br>
-        
+
 
             <label for="fecha_nacimiento">Fecha de nacimiento:</label>
 
@@ -175,7 +178,7 @@
         <input type="button" value="Botón (input button)">
 
         <!-- type="image": crea un botón de envío con una imagen; src: indica la  ruta o URL del recurso externo, en este caso la imagen; alt: texto alternativo si no carga la imagen -->
-       <input type="image" src="https://placehold.co/100x30?text=Enviar" alt="Botón enviar con imagen">
+        <input type="image" src="send.svg" alt="Botón enviar con imagen">
 
         <!-- button: crea un elemento botón que puede contener texto o etiquetas HTML -->
         <button type="submit">Enviar (button submit)</button>
@@ -217,6 +220,25 @@
         <button type="submit">Buscar en mapa</button>
     </form>
     <hr>
-    
+
+
+    <form action="https://validator.w3.org/nu/" method="get">
+        <label for="url_web">URL en GitHub Pages:</label>
+
+        <!-- input type="url": crea un campo para introducir una dirección web URL -->
+        <input type="url" id="url_web" name="doc" value=>
+        <br><br>
+
+        <input type="checkbox" id="ver_codigo" name="showsource" value="yes">
+
+        <!-- for="ver_codigo": se pone en la etiqueta label y sirve para vincunlarla con un control de formulario que tenga id="ver_codigo", lo que mejora la accesibilidad -->
+        <label for="ver_codigo">Ver el código</label>
+        <br><br>
+
+        <button type="submit">Validar HTML</button>
+    </form>
+    <hr>
+
 </body>
+
 </html>
