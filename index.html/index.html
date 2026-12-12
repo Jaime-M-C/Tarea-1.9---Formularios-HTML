@@ -69,6 +69,34 @@
 
     </fieldset>
     <br>
-    
+
+
+    <fieldset>
+        <legend>Preferencias</legend>
+
+        <p>Turno:</p>
+
+        <!-- type="radio": crea un botón de opción para que el usuario elija una sola opción; checked: marca la opción por defecto cuando se carga la página -->
+        <input type="radio" id="turno_manana" name="turno" value="manana" checked>
+        <label for="turno_manana">Mañana</label>
+
+        <input type="radio" id="turno_tarde" name="turno" value="tarde">
+        <label for="turno_tarde">Tarde</label>
+        <br><br>
+
+        <p>Intereses:</p>
+
+        <!-- type="checkbox": crea una casilla de verificación para que el usuario pueda marcar o desmarcar opciones de forma independiente -->
+        <input type="checkbox" id="int_lmsgi" name="intereses" value="lmsgi">
+        <label for="int_web">Lenguajes de marcas y sistemas de gestión de información</label>
+
+        <input type="checkbox" id="int_entornos" name="intereses" value="entornos">
+        <label for="int_redes">Entornos de desarrollo</label>
+
+        <input type="checkbox" id="int_datos" name="intereses" value="datos">
+        <label for="int_datos">Bases de datos</label>
+        <br><br>
+
+
 </body>
 </html>
