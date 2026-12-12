@@ -15,6 +15,33 @@
 
         <!-- legend: pone un título o etiqueta descriptiva a un campo creado con fieldset -->
         <legend>Datos personales by Jaime</legend>
+
+        <!-- label: una etiqueta descriptiva asociada a un campo; for: enlaza el label con el id del campo -->
+        <label for="nombre">Nombre:</label>
+
+        <!-- input: crea campos interactivos para introducir datos; type="text": caja texto de una sola línea; id: identificador único; name: identifica cada dato cuando se envía al formulario; placeholder: mueestra un texto de ayuda o ejemplo dentro de un campo; required: obliga a rellenar un campo; autofocus: enfoca un elemnto del formulario al cargar la página; size: ancho visible aproximado en caracteres; maxlength: número máximo de caracteres permitidos que se pueden escribir-->
+        <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required autofocus size="30" maxlength="40">
+
+        <!-- br: introduce un salto de línea -->
+        <br><br>
+
+        <label for="contrasena">Contraseña:</label>
+
+        <!-- type="password": oculta los caracteres escritos con puntos o asteriscos; minlength: número mínimo de caracteres permitidos que se pueden escribir -->
+        <input type="password" id="contrasena" name="contrasena" minlength="8">
+        <br><br>
+
+        <label for="correo">Correo electrónico:</label>
+
+        <!-- type="email": revisa que el texto tenga formato de correo electrónico -->
+        <input type="email" id="correo" name="correo" required>
+        <br><br>
+
+        <label for="telefono">Teléfono:</label>
+
+        <!-- type="tel": campo pensado para números de teléfono; pattern: define un formato exacto que el valor del campo debe cumplir -->
+        <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}">
+        <br><br>
     
 </body>
 </html>
