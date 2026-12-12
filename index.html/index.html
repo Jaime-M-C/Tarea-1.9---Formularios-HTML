@@ -19,7 +19,7 @@
             <!-- label: una etiqueta descriptiva asociada a un campo; for: enlaza el label con el id del campo -->
             <label for="nombre">Nombre:</label>
 
-            <!-- input: crea campos interactivos para introducir datos; type="text": caja texto de una sola línea; id: identificador único; name: identifica cada dato cuando se envía al formulario; placeholder: mueestra un texto de ayuda o ejemplo dentro de un campo; required: obliga a rellenar un campo; autofocus: enfoca un elemnto del formulario al cargar la página; size: ancho visible aproximado en caracteres; maxlength: número máximo de caracteres permitidos que se pueden escribir-->
+            <!-- input: crea campos interactivos para introducir datos; type="text": caja texto de una sola línea; id: identificador único; name: identifica cada dato cuando se envía al formulario; placeholder: muestra un texto de ayuda o ejemplo dentro de un campo; required: obliga a rellenar un campo; autofocus: enfoca un elemnto del formulario al cargar la página; size: ancho visible aproximado en caracteres; maxlength: número máximo de caracteres permitidos que se pueden escribir-->
             <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required autofocus size="30" maxlength="40">
 
             <!-- br: introduce un salto de línea -->
@@ -88,10 +88,10 @@
 
             <!-- type="checkbox": crea una casilla de verificación para que el usuario pueda marcar o desmarcar opciones de forma independiente -->
             <input type="checkbox" id="int_lmsgi" name="intereses" value="lmsgi">
-            <label for="int_web">Lenguajes de marcas y sistemas de gestión de información</label>
+            <label for="int_lmsgi">Lenguajes de marcas y sistemas de gestión de información</label>
 
             <input type="checkbox" id="int_entornos" name="intereses" value="entornos">
-            <label for="int_redes">Entornos de desarrollo</label>
+            <label for="int_entornos">Entornos de desarrollo</label>
 
             <input type="checkbox" id="int_datos" name="intereses" value="datos">
             <label for="int_datos">Bases de datos</label>
@@ -165,7 +165,7 @@
         <br>
 
 
-        <!-- type="submit": crea un botón envía los datos del formulario -->
+        <!-- type="submit": crea un botón que envía los datos del formulario -->
         <input type="submit" value="Enviar (input submit)">
 
         <!-- type="reset": crea un botón que restaura los campos del formulario a sus valores iniciales -->
@@ -174,8 +174,8 @@
         <!-- type="button": crea un botón genérico sin acción por defecto -->
         <input type="button" value="Botón (input button)">
 
-        <!-- type="image": crea un botón de envío con una imagen; src: indica ruta o URL del recurso externo, en este caso la imagen; alt: texto alternativo si no carga la imagen -->
-        <input type="image" src="https://via.placeholder.com/100x30?text=Enviar" alt="Botón enviar con imagen">
+        <!-- type="image": crea un botón de envío con una imagen; src: indica la  ruta o URL del recurso externo, en este caso la imagen; alt: texto alternativo si no carga la imagen -->
+       <input type="image" src="https://placehold.co/100x30?text=Enviar" alt="Botón enviar con imagen">
 
         <!-- button: crea un elemento botón que puede contener texto o etiquetas HTML -->
         <button type="submit">Enviar (button submit)</button>
@@ -200,6 +200,7 @@
         <button type="submit">Buscar en Wikipedia</button>
     </form>
     <hr>
+
 
 </body>
 </html>
