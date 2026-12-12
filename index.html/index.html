@@ -135,5 +135,34 @@
         <br><br>
 
 
+        <label for="modulos">Módulos:</label>
+
+        <!-- select: crea un menú desplegable o lista de selección; multiple: permite elegir más de una opción -->
+        <select id="modulos" name="modulos" multiple>
+
+            <!-- optgroup: agrupa opciones relacionadas dentro de un select -->
+            <optgroup label="Primer curso">
+
+                <!-- option: define cada una de las opciones individuales que aparecen dentro de un select o de un optgroup que está dentro de un select; selected: indica que una etiqueta option viene marcada por defecto cuando se carga la página. -->
+                <option value="lm" selected>Lenguajes de marcas</option>
+                <option value="bd">Bases de datos</option>
+
+            </optgroup>
+
+            <optgroup label="Segundo curso">
+                <option value="si">Sistemas informáticos</option>
+                <option value="edd">Entornos de desarrollo</option>
+            </optgroup>
+
+        </select>
+        <br><br>
+
+        <label for="comentarios">Comentarios:</label>
+
+        <!-- textarea: crea un cuadro de texto multilínea para que el usuario pueda escribir textos largos; rows: indica el número de filas visibles; cols: indica el ancho visible en columnas -->
+        <textarea id="comentarios" name="comentarios" rows="4" cols="35"></textarea>
+    </fieldset>
+    <br>
+
 </body>
 </html>
