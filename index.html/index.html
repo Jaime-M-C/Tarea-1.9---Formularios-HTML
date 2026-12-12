@@ -184,5 +184,22 @@
     </form>
     <hr>
 
+
+    <form action="https://es.wikipedia.org/w/index.php" method="get">
+        <label for="busqueda_wiki">Buscar en Wikipedia:</label>
+
+        <!-- type="search": crea un campo de búsqueda; list: conecta el input con un datalist usando el mismo identificador -->
+        <input type="search" id="busqueda_wiki" name="search" list="sugerencias_wiki">
+
+        <!-- datalist: define una lista de opciones sugeridas para un input de texto o de búsqueda -->
+        <datalist id="sugerencias_wiki">
+            <option value="Formulario web">
+            <option value="HTML">
+            <option value="Protocolo de transferencia de hipertexto">
+        </datalist>
+        <button type="submit">Buscar en Wikipedia</button>
+    </form>
+    <hr>
+
 </body>
 </html>
